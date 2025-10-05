@@ -1,0 +1,1 @@
+A traffic light with little faces to help people know what to do.

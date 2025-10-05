@@ -1,0 +1,1 @@
+A traffic light with an orange and a red having faces drawn on them.

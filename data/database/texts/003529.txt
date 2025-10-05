@@ -1,0 +1,1 @@
+A display of different pizzas in a restaurant.

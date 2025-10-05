@@ -1,0 +1,1 @@
+Public clock tells the time on a street corner.

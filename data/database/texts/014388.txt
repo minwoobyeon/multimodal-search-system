@@ -1,0 +1,1 @@
+A display with lots of containers of different fruits.

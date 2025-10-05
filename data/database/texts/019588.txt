@@ -1,0 +1,1 @@
+A view of a oven with the food flipped over in it.

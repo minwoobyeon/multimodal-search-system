@@ -1,0 +1,1 @@
+A display of clocks inside a shop window.

@@ -1,0 +1,1 @@
+A white Wii component with two buttons and four lights.
