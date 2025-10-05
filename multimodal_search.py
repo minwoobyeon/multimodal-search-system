@@ -5,14 +5,12 @@
 
 import numpy as np
 import os
-import cv2
 from PIL import Image
 import torch
 from transformers import CLIPProcessor, CLIPModel
 from pymilvus import connections, FieldSchema, CollectionSchema, DataType, Collection, utility
 import streamlit as st
-from typing import List, Tuple, Optional
-import time
+from typing import List, Tuple
 
 class MultimodalSearchSystem:
     def __init__(self):
@@ -211,8 +209,8 @@ class MultimodalSearchSystem:
                 output_fields=[]
             )
             
-            # 결과 반환 (ID, 거리)
-            return [(hit.id, hit.distance) for hit in results[0]]
+            # 결과 반환 (ID, 거리) - results[0]를 리스트로 변환
+            return [(hit.id, hit.distance) for hit in list(results[0])]
             
         except Exception as e:
             print(f"❌ 텍스트-이미지 검색 실패: {e}")
@@ -234,8 +232,8 @@ class MultimodalSearchSystem:
                 output_fields=[]
             )
             
-            # 결과 반환 (ID, 거리)
-            return [(hit.id, hit.distance) for hit in results[0]]
+            # 결과 반환 (ID, 거리) - results[0]를 리스트로 변환
+            return [(hit.id, hit.distance) for hit in list(results[0])]
             
         except Exception as e:
             print(f"❌ 이미지-텍스트 검색 실패: {e}")
