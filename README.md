@@ -44,6 +44,7 @@ multimodal-search/
 ├── test_search.py            # 테스트 스크립트
 ├── requirements.txt          # 의존성 목록
 ├── README.md                 # 프로젝트 문서
+├── images/                   # 스크린샷 및 이미지
 ├── milvus-setup/             # Milvus 서버 설정
 │   ├── start.sh              # 서버 시작 스크립트
 │   └── milvus_diskann_example.py # 예제 코드
@@ -57,6 +58,20 @@ multimodal-search/
         ├── images/           # 쿼리 이미지
         └── texts/            # 쿼리 텍스트
 ```
+
+## 데모 화면
+
+<p align="center">
+  <img src="images/text_to_image_search.png" alt="텍스트-이미지 검색" width="650"/><br>
+  <sub>텍스트 쿼리로 이미지 검색 결과 예시</sub>
+</p>
+<br>
+
+<p align="center">
+  <img src="images/image_to_text_search.png" alt="이미지-텍스트 검색" width="650"/><br>
+  <sub>이미지 쿼리로 텍스트 검색 결과 예시</sub>
+</p>
+
 
 ## 빠른 시작
 
